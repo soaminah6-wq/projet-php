@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Formulaire HTML + PHP</title>
+</head>
+<body>
+  <h1>Formulaire d'inscription</h1>
+  <form action="traitement.php" method="POST">
+    <label for="nom">Nom :</label>
+    <input type="text" id="nom" name="nom" required minlength="2" maxlength="50"><br><br>
+
+    <label for="email">Email :</label>
+    <input type="email" id="email" name="email" required><br><br>
+
+    <label for="password">Mot de passe :</label>
+    <input type="password" id="password" name="password" required minlength="6"><br><br>
+
+    <label>Sexe :</label>
+    <input type="radio" name="sexe" value="H" required> Homme
+    <input type="radio" name="sexe" value="F"> Femme<br><br>
+
+    <label for="ville">Ville :</label>
+    <select name="ville" id="ville" required>
+      <option value="">--Choisir--</option>
+      <option value="Lyon">Lyon</option>
+      <option value="Paris">Paris</option>
+      <option value="Marseille">Marseille</option>
+    </select><br><br>
+
+    <label>Loisirs :</label><br>
+    <input type="checkbox" name="loisirs[]" value="Sport"> Sport<br>
+    <input type="checkbox" name="loisirs[]" value="Lecture"> Lecture<br>
+    <input type="checkbox" name="loisirs[]" value="Musique"> Musique<br><br>
+
+    <label for="animaux">Animaux de compagnie :</label>
+    <input type="text" id="animaux" name="animaux" placeholder="ex: chat, chien"><br><br>
+
+    <button type="submit">Envoyer</button>
+  </form>
+</body>
+</html>
